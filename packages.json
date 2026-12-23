@@ -1,0 +1,19 @@
+{
+  "components": [
+    "github.com/TommyB123/advanced-settings:1.0.7",
+    "https://github.com/openmultiplayer/example-component:v1.0.0"
+  ],
+  "plugins": [
+    "github.com/samp-incognito/samp-streamer-plugin:v2.9.6",
+    "https://github.com/pawn-lang/sscanf:v2.8.3"
+  ],
+  "includes": [
+    "github.com/pawn-lang/samp-stdlib:0.3.7-R2-1-1",
+    "https://github.com/pawn-lang/YSI-Includes"
+  ],
+  "exclude": [
+    "a_npc.inc",
+    "*.md",
+    "*/tests/*"
+  ]
+}

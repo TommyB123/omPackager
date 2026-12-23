@@ -1,3 +1,5 @@
+*Note: this is 100% vibe coded so your mileage may vary and all that fun stuff. It has also only been tested on Linux so far.*
+
 # omPackager (`omPackager.py`)
 
 Standalone Python 3 script that installs **open.mp components**, **legacy SA-MP plugins**, and **standard include libraries** into a project directory.
@@ -31,8 +33,8 @@ python omPackager.py -p packages.json -C C:\path\to\omp-server
 ```bash
 # Add + install one package (also appends to packages.json)
 python3 omPackager.py install plugin github.com/samp-incognito/samp-streamer-plugin:v2.9.6
-python3 omPackager.py install component github.com/TommyB123/advanced-settings:1.0.7
-python3 omPackager.py install include https://github.com/pawn-lang/YSI-Includes
+python3 omPackager.py install component github.com/Y-Less/sscanf:v2.13.8
+python3 omPackager.py install include github.com/TommyB123/advanced-settings:1.0.7
 
 # Remove files + packages.json entry + cache entry
 python3 omPackager.py uninstall github.com/samp-incognito/samp-streamer-plugin:v2.9.6
